@@ -7,7 +7,6 @@
 
 ### **Servers**
 - **Production Server**: `https://auditai.apis.remedyway.om`
-- **Mock Server**: `https://virtserver.swaggerhub.com/OrjuwanAl-Wadeai/auditAI/1.0.0`
 
 ### **Endpoints**
 
